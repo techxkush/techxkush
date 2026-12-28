@@ -85,9 +85,10 @@ The vision includes:
 <div align="center">
 
 <a href="https://leetcode.com/u/techxkush/">
-
-<img src="https://leetcard.jacoblin.cool/techxkush?theme=dark&font=JetBrains%20Mono&ext=heatmap" alt="LeetCode Stats and Submission Heatmap" />
-
+  <img
+    src="https://leetcard.jacoblin.cool/techxkush?theme=dark&font=JetBrains%20Mono&ext=heatmap&colors=0d1117,161b22,e6edf3,c9d1d9,0e4429,006d32,26a641,39d353"
+    alt="LeetCode Stats and Heatmap"
+  />
 </a>
 
 <br/><br/>
