@@ -83,20 +83,16 @@ The vision includes:
 ## `leetcode_progress.log`
 
 <div align="center">
-
-<a href="https://leetcode.com/u/techxkush/">
-  <img
-    src="https://leetcard.jacoblin.cool/techxkush?theme=dark&font=JetBrains%20Mono&ext=heatmap&colors=0d1117,161b22,e6edf3,c9d1d9,0e4429,006d32,26a641,39d353"
-    alt="LeetCode Stats and Heatmap"
-  />
-</a>
-
-<br/><br/>
-
-<a href="https://leetcode.com/u/techxkush/">
-<img src="https://img.shields.io/badge/LEETCODE-VIEW_PROFILE-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
-</a>
-
+  <a href="https://leetcode.com/u/techxkush/">
+    <img
+      src="https://leetcard.jacoblin.cool/techxkush?font=JetBrains%20Mono&ext=heatmap&colors=0d1117,161b22,e6edf3,ffffff,39ff14,5dff38,86ff00,baff39"
+      alt="LeetCode Stats and Heatmap"
+    />
+  </a>
+  <br/><br/>
+  <a href="https://leetcode.com/u/techxkush/">
+    <img src="https://img.shields.io/badge/LEETCODE-VIEW_PROFILE-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
+  </a>
 </div>
 
 > **Consistency is key.** Every submission counts. One problem at a time. 🔥
